@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Трамвайное предприятие Новосибирска</title>
+    <meta name="description" content="Обратная связь с МКП Горэлектротранспорт. Адреса трамвайных депо Новосибирска, телефоны горячей линии.">
+    <meta name="keywords" content="адрес трамвайное депо новосибирск, написать обращение транспорт">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-flex">
+            <div class="logo"><span>Tram</span>NSK</div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="routes.html">Маршруты</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-padding">
+        <h1>Обратная связь и депо</h1>
+        
+        <div class="grid-two-columns space-top">
+          
+            <section class="contact-info">
+                <h2>Контактные данные</h2>
+                <p><strong>Центральный офис:</strong> г. Новосибирск, ул. Сибиряков-Гвардейцев, 49</p>
+                <p><strong>Телефон горячей линии:</strong> +117</p>
+                <p><strong>Email:</strong> bogdankozodoy@gmail.com</p>
+                
+                <div class="depot-box">
+                    <h3>Наши подразделения:</h3>
+                    <ul>
+                        <li><strong>Левобережное трамвайное депо</strong> (ул. Троллейная, 83)</li>
+                        <li><strong>Правобережное трамвайное депо</strong> (ул. Кошурникова, 1)</li>
+                    </ul>
+                </div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2724.9221237404236!2d82.90143725390588!3d54.94894325135156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x42dfe76bb352d32b%3A0xae4edd0c5b6f2165!2z0KLRgNCw0LzQstCw0LnQvdC-0LUg0JTRjdC_0L4!5e0!3m2!1sru!2sru!4v1796110441227!5m2!1sru!2sru" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </section>
+              
+            <section class="contact-form-container">
+                 <h2>Напишите нам</h2>
+                   <form action="#" method="POST" class="feedback-form">
+                      <div class="form-group">
+                        <label for="username">Ваше имя:</label>
+                        <input type="text" id="username" name="name" required placeholder="Иван Иванов">
+                    </div>
+                    <div class="form-group">
+                        <label for="useremail">Ваш Email:</label>
+                        <input type="email" id="useremail" name="email" required placeholder="example@mail.ru">
+                     </div>
+                    <div class="form-group">
+                        <label for="message">Суть обращения / Отзыв о маршруте:</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Например, отзыв о работе маршрута №13..."></textarea>
+                     </div>
+                     <button type="submit" class="btn-submit">Отправить сообщение</button>
+                    
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026г. Новосибирск. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
